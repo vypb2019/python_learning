@@ -1,0 +1,149 @@
+# 🐍 100 BÀI PYTHON THEO NGÀY (CHO BÉ 6–7 TUỔI)
+
+## 🟢 NHÓM 1 (Ngày 1–10): LÀM QUEN PYTHON – PRINT
+
+1. In chữ “Xin chào”
+2. In tên bé
+3. In 2 dòng chữ
+4. In 3 dòng chữ
+5. In câu “Em đang học Python”
+6. In lời chúc buổi sáng
+7. In lời chúc buổi tối
+8. In câu bé tự nghĩ
+9. In bài thơ 2 dòng
+10. In 5 dòng chữ bất kỳ
+
+---
+
+## 🟢 NHÓM 2 (Ngày 11–20): PRINT + TRANG TRÍ
+
+11. In chữ có dấu !
+12. In chữ có dấu ?
+13. In câu có số
+14. In 2 câu khác nhau
+15. In chữ viết hoa
+16. In chữ viết thường
+17. In lời chào + tên
+18. In câu có khoảng trắng
+19. In “Python rất vui”
+20. Bé tự sáng tạo 5 câu
+
+---
+
+## 🟢 NHÓM 3 (Ngày 21–30): BIẾN (HỘP CHỨA CHỮ)
+
+21. Tạo biến tên
+22. In biến tên
+23. Tạo biến trường học
+24. In tên + trường
+25. Tạo biến màu yêu thích
+26. In màu yêu thích
+27. Đổi giá trị biến
+28. In lại biến mới
+29. 2 biến – 2 dòng
+30. 3 biến – 3 dòng
+
+---
+
+## 🟡 NHÓM 4 (Ngày 31–40): INPUT – MÁY HỎI BÉ
+
+31. Máy hỏi tên
+32. In tên bé
+33. Máy hỏi tuổi
+34. In tuổi
+35. Hỏi tên + tuổi
+36. In lời chào có tên
+37. Hỏi món ăn thích
+38. In món ăn
+39. Hỏi môn học thích
+40. In câu trả lời
+
+---
+
+## 🟡 NHÓM 5 (Ngày 41–50): INPUT + PRINT NHIỀU DÒNG
+
+41. Hỏi tên – in 2 dòng
+42. Hỏi tuổi – in 2 dòng
+43. Hỏi tên + trường
+44. Hỏi tên + màu
+45. Hỏi tên + con vật thích
+46. In lời chúc riêng cho bé
+47. In “Chúc con học giỏi”
+48. In “Chúc con vui vẻ”
+49. In 3 câu liên tiếp
+50. Bé tự đặt câu hỏi cho máy
+
+---
+
+## 🟠 NHÓM 6 (Ngày 51–60): IF (NẾU ĐƠN GIẢN)
+
+51. Nếu tên là “An” thì in lời chào
+52. Nếu tuổi là “6” thì in lớp 1
+53. Nếu tuổi là “7” thì in lớp 2
+54. Nếu thích màu đỏ thì in ❤️
+55. Nếu thích mèo thì in 🐱
+56. Nếu thích chó thì in 🐶
+57. Điều kiện đúng
+58. Điều kiện sai (không in gì)
+59. Đổi giá trị để thấy khác
+60. Bé tự chọn điều kiện
+
+---
+
+## 🟠 NHÓM 7 (Ngày 61–70): LẶP NHẸ (FOR)
+
+61. In “Xin chào” 3 lần
+62. In “Python” 5 lần
+63. In số 1
+64. In số 1–3
+65. In số 1–5
+66. In lời chúc nhiều lần
+67. In tên bé nhiều lần
+68. In hình sao *
+69. In 2 dòng lặp
+70. Bé chọn số lần lặp
+
+---
+
+## 🔵 NHÓM 8 (Ngày 71–80): VẼ BẰNG PYTHON (TURTLE)
+
+71. Vẽ đường thẳng
+72. Vẽ hình vuông
+73. Vẽ hình tam giác
+74. Vẽ hình tròn
+75. Đổi màu vẽ
+76. Vẽ 2 hình
+77. Vẽ hình to
+78. Vẽ hình nhỏ
+79. Vẽ theo mẫu
+80. Bé vẽ tự do
+
+---
+
+## 🔵 NHÓM 9 (Ngày 81–90): MINI PROJECT
+
+81. Chương trình giới thiệu bản thân
+82. Chương trình chào buổi sáng
+83. Chương trình hỏi tên
+84. Chương trình hỏi tuổi
+85. Chương trình chúc mừng sinh nhật
+86. Chương trình hỏi sở thích
+87. Chương trình in hình
+88. Chương trình vẽ hình
+89. Chương trình bé tự đặt tên
+90. Chạy cho bố mẹ xem
+
+---
+
+## 🟣 NHÓM 10 (Ngày 91–100): CỦNG CỐ + SÁNG TẠO
+
+91. Sửa chương trình cũ
+92. Thêm câu mới
+93. Đổi chữ trong chương trình
+94. Đổi màu vẽ
+95. Tạo file mới
+96. Đặt tên file
+97. Chạy lại chương trình
+98. Bé tự gõ không nhìn mẫu
+99. Bé giải thích “máy làm gì”
+100. 🎉 **TỔNG KẾT – NHẬN CHỨNG NHẬN LẬP TRÌNH VIÊN NHÍ**

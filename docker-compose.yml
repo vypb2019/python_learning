@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  python-app:
+    build: .
+    container_name: python-learning
+    volumes:
+      # Mount code để sửa file không cần build lại
+      - .:/app
+    # Override CMD để chạy interactive shell hoặc script khác
+    # Bỏ comment dòng dưới để vào Python REPL: docker-compose run python-app python
+    # command: python
+    stdin_open: true
+    tty: true
